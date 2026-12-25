@@ -17,7 +17,16 @@ function __( $text, $domain = null ) {
 
 require dirname( __DIR__ ) . '/includes/class-tax-id-checkout-validator.php';
 
+require dirname( __DIR__ ) . '/includes/class-tax-id-checkout-countries.php';
+
 $cases = array(
+	array( 'MX', 'XAXX000231000', false ),
+	array( 'MX', 'XAXX000229000', true ),
+	array( 'MX', 'XAXX230229000', false ),
+	array( 'MX', 'XAXX240229000', true ),
+	array( 'MX', 'ABC240431000', false ),
+	array( 'MX', 'ABC240430000', true ),
+	array( 'MX', 'ABC240000000', false ),
 	array( 'BR', '529.982.247-25', true ),
 	array( 'BR', '529.982.247-26', false ),
 	array( 'BR', '111.111.111-11', false ),
@@ -28,6 +37,10 @@ $cases = array(
 	array( 'CL', '12.345.678-5', true ),
 	array( 'CL', '12.345.678-4', false ),
 );
+
+foreach ( Tax_ID_Checkout_Countries::named() as $code => $field ) {
+	$cases[] = array( $code, $field['placeholder'], true );
+}
 
 $failed = 0;
 foreach ( $cases as $case ) {

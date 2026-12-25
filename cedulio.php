@@ -1,14 +1,14 @@
 <?php
 /**
  * Plugin Name:       Cedulio – Tax ID Fields for WooCommerce
- * Plugin URI:        https://wordpress.org/plugins/cedulio/
+ * Plugin URI:        https://cedulio-wp.vercel.app
  * Description:       Ask for the right tax ID in every country (CPF/CNPJ, RUC, CUIT, RUT, RFC, NIF, VAT number…) with real check-digit validation, plus house number, neighborhood and postcode autofill. Works with the block and the classic checkout.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
  * Author:            Marcos Arellano
- * Author URI:        https://marcos-arellano.vercel.app
+ * Author URI:        https://marcosarellano.vercel.app/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       cedulio
@@ -23,7 +23,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TAX_ID_CHECKOUT_VERSION', '1.0.0' );
+define( 'TAX_ID_CHECKOUT_VERSION', '1.0.1' );
 define( 'TAX_ID_CHECKOUT_FILE', __FILE__ );
 define( 'TAX_ID_CHECKOUT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TAX_ID_CHECKOUT_URL', plugin_dir_url( __FILE__ ) );

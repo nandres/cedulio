@@ -10,7 +10,7 @@ Plugin de WooCommerce que pide el documento fiscal correcto según el país y lo
 
 *Los datos de la imagen son de demostración.*
 
-> Este repositorio tiene la **versión gratis** (1.0.0). Cedulio Pro se vende aparte y su código no está acá.
+> Este repositorio tiene la **versión gratis** (1.0.1). Cedulio Pro se vende aparte y su código no está acá.
 
 ## Qué hace
 
@@ -26,7 +26,7 @@ WordPress 6.5, PHP 7.4 y WooCommerce 9.9 o superiores.
 
 ## Instalarlo
 
-1. Bajá el repositorio con **Code → Download ZIP** y renombrá la carpeta a `cedulio` dentro del zip.
+1. Descargá [cedulio-1.0.1.zip](https://github.com/nandres/cedulio/releases/download/v1.0.1/cedulio-1.0.1.zip) sin descomprimirlo.
 2. En WordPress, andá a **Plugins → Añadir nuevo → Subir plugin**.
 3. Activalo y configurá en **WooCommerce → Cedulio** dónde pedir el documento.
 
@@ -36,10 +36,10 @@ WordPress 6.5, PHP 7.4 y WooCommerce 9.9 o superiores.
 php tests/validator-test.php
 ```
 
-Prueba números válidos e inválidos de Brasil, España y Chile sin necesidad de WordPress. El CI la corre junto con la revisión de sintaxis, en PHP 7.4 y 8.3. La suite completa contra una librería independiente, que aparece en la imagen, no forma parte de este repositorio.
+Comprueba documentos de Brasil, España y Chile, fechas del RFC mexicano y los ejemplos de los campos de cada país sin necesidad de WordPress. El CI la corre junto con la revisión de sintaxis, en PHP 7.4 y 8.3. La suite completa contra una librería independiente, que aparece en la imagen, no forma parte de este repositorio.
 
 ## Licencia
 
 [GPL-2.0-or-later](LICENSE).
 
-Hecho por **Marcos Arellano** · [marcos-arellano.vercel.app](https://marcos-arellano.vercel.app)
+Hecho por **Marcos Arellano** · [marcosarellano.vercel.app](https://marcosarellano.vercel.app/)

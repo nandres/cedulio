@@ -2,8 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Cedulio 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cedulio\n"
+"Project-Id-Version: Cedulio 1.0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/nandres/cedulio/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: cedulio.php
-msgid "https://wordpress.org/plugins/cedulio/"
+msgid "https://cedulio-wp.vercel.app"
 msgstr ""
 
 #. Description of the plugin
@@ -39,7 +39,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: cedulio.php
-msgid "https://marcos-arellano.vercel.app"
+msgid "https://marcosarellano.vercel.app/"
 msgstr ""
 
 #: includes/class-tax-id-checkout-admin.php:31

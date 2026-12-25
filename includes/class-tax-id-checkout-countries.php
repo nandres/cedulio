@@ -26,14 +26,14 @@ class Tax_ID_Checkout_Countries {
 	 */
 	public static function named() {
 		$countries = array(
-			'BR' => array( __( 'CPF or CNPJ', 'cedulio' ), '000.000.000-00' ),
-			'PY' => array( __( 'RUC or CI', 'cedulio' ), '1234567-8' ),
+			'BR' => array( __( 'CPF or CNPJ', 'cedulio' ), '529.982.247-25' ),
+			'PY' => array( __( 'RUC or CI', 'cedulio' ), '1234567-9' ),
 			'AR' => array( __( 'CUIT, CUIL or DNI', 'cedulio' ), '20-12345678-6' ),
 			'CL' => array( __( 'RUT', 'cedulio' ), '12.345.678-5' ),
 			'UY' => array( __( 'RUT or CI', 'cedulio' ), '1.234.567-2' ),
-			'PE' => array( __( 'RUC or DNI', 'cedulio' ), '20123456789' ),
-			'CO' => array( __( 'NIT or ID number (cédula)', 'cedulio' ), '900.123.456-7' ),
-			'EC' => array( __( 'RUC or ID number (cédula)', 'cedulio' ), '1712345678' ),
+			'PE' => array( __( 'RUC or DNI', 'cedulio' ), '20123456786' ),
+			'CO' => array( __( 'NIT or ID number (cédula)', 'cedulio' ), '900.123.456-8' ),
+			'EC' => array( __( 'RUC or ID number (cédula)', 'cedulio' ), '1712345675' ),
 			'BO' => array( __( 'NIT or CI', 'cedulio' ), '1234567' ),
 			'VE' => array( __( 'RIF', 'cedulio' ), 'J-12345678-9' ),
 			'MX' => array( __( 'RFC', 'cedulio' ), 'XAXX010101000' ),

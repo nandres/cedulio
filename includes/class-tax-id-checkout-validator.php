@@ -494,8 +494,10 @@ class Tax_ID_Checkout_Validator {
 		if ( preg_match( '/^([A-ZÑ&]{3,4})(\d{2})(\d{2})(\d{2})[A-Z0-9]{3}$/u', $id, $m ) ) {
 			$month = (int) $m[3];
 			$day   = (int) $m[4];
-			$valid = $month >= 1 && $month <= 12 && $day >= 1 && $day <= 31;
-			return self::result( $valid, 'rfc', 3 === mb_strlen( $m[1] ), $id );
+			// The two-digit year is ambiguous. Use 2000–2099 to allow 29 February in year 00.
+			$valid   = checkdate( $month, $day, 2000 + (int) $m[2] );
+			$company = (bool) preg_match( '/^.{3}$/u', $m[1] );
+			return self::result( $valid, 'rfc', $company, $id );
 		}
 
 		return self::result( false, 'rfc', null, $id );

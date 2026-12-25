@@ -1,8 +1,8 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Cedulio 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cedulio\n"
+"Project-Id-Version: Cedulio 1.0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/nandres/cedulio/issues\n"
 "POT-Creation-Date: 2026-10-31T05:18:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
@@ -23,8 +23,8 @@ msgstr "Cedulio"
 
 #. Plugin URI of the plugin
 #: cedulio.php
-msgid "https://wordpress.org/plugins/cedulio/"
-msgstr "https://br.wordpress.org/plugins/tax-id-checkout/"
+msgid "https://cedulio-wp.vercel.app"
+msgstr "https://cedulio-wp.vercel.app"
 
 #. Description of the plugin
 #: cedulio.php
@@ -46,8 +46,8 @@ msgstr "Marcos Arellano"
 
 #. Author URI of the plugin
 #: cedulio.php
-msgid "https://marcos-arellano.vercel.app"
-msgstr "https://marcos-arellano.vercel.app"
+msgid "https://marcosarellano.vercel.app/"
+msgstr "https://marcosarellano.vercel.app/"
 
 #: includes/class-tax-id-checkout-admin.php:31
 msgid "Settings"

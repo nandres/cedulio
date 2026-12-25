@@ -4,7 +4,7 @@ Tags: cpf, cnpj, vat, tax id, checkout fields
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -53,11 +53,11 @@ Yes. In the block checkout the field label follows the billing country live. It 
 
 = Which countries are validated? =
 
-Check digits are verified for Brazil, Paraguay, Argentina, Chile, Uruguay, Peru, Colombia, Ecuador, Spain, Portugal and Italy. Mexico's RFC, EU VAT numbers and other countries are checked for format. You can switch validation to "format only" or turn it off.
+Check digits are verified for Brazil, Paraguay, Argentina, Chile, Uruguay, Peru, Colombia, Ecuador, Spain, Portugal and Italy. Mexico's RFC is checked for format and a valid calendar date. EU VAT numbers and other countries are checked for format. You can switch validation to "format only" or turn it off.
 
 = What if a customer's real number is rejected? =
 
-The rules follow each tax authority's published algorithm and were tested against thousands of numbers. When a rule is known to have exceptions (Mexican RFC, Ecuadorian company RUC), only the format is checked, so real customers are never blocked.
+The rules follow each tax authority's published algorithm and were tested against thousands of numbers. For Mexican RFCs we check the format and date without requiring the check digit. For Ecuadorian company RUCs we check the format.
 
 = I use Brazilian Market on WooCommerce. Can I switch? =
 
@@ -84,10 +84,17 @@ When "Postcode autofill" is on (it can be turned off in the settings), the postc
 
 == Changelog ==
 
+= 1.0.1 =
+* Validate RFC dates against the calendar, including leap years.
+* Update checkout examples and correct plugin and author links.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Reject invalid RFC dates and show consistent tax ID examples.
 
 = 1.0.0 =
 First release.
